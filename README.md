@@ -1,8 +1,8 @@
-# Neuro
+# Nero
 
 **AI-powered Maritime Oil Spill Intelligence Platform**
 
-Neuro automates the complete oil-spill investigation workflow: it detects marine
+Nero automates the complete oil-spill investigation workflow: it detects marine
 oil spills from satellite imagery, characterises them, reconstructs where and when the
 spill originated, retrieves historical vessel traffic, ranks suspect vessels with
 explainable evidence, forecasts spill drift, assesses environmental impact, and produces
